@@ -6,3 +6,4 @@ venv/
 *.csv
 *.xlsx
 ~$*
+!soundcloud_example_stats.xlsx
